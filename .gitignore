@@ -1,0 +1,17 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+
+# Configuração local do Claude Code
+.claude/settings.local.json
+
+# Fotos e arquivos pessoais (nunca publicar)
+personagens/
+*.jpg
+*.jpeg
+*.png
